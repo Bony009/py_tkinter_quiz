@@ -1,0 +1,35 @@
+
+Which data type can you use as a key in a dictionary?
+A) A list
+B) A tuple
+C) A dictionary
+D) A set
+ANSWER: B
+
+What is the result of 3 + 2 * 4?
+A) 20
+B) 14
+C) 24
+D) 11
+ANSWER: B
+
+Which keyword is used to define a function in Python?
+A) func
+B) function
+C) def
+D) define
+ANSWER: C
+
+What does len("Hello") return?
+A) 4
+B) 5
+C) 6
+D) 10
+ANSWER: B
+
+Which data type stores True or False?
+A) int
+B) str
+C) float
+D) bool
+ANSWER: D
